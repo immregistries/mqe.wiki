@@ -13,4 +13,4 @@ Unzip the contents into a local folder. Recommended folder name: MQE
 In the MQE folder you will find the start script. On PC systems double click the start.bat file or on other systems click or run start.sh. 
 
 ## Open in Web Browser
-MQE Tool should now be running on your local system. You can access it via your browser here: [http://localhost:8756/mqe](http://localhost:8756/mqe)
+MQE Tool should now be running on your local system here: [http://localhost:8756/mqe](http://localhost:8756/mqe)
