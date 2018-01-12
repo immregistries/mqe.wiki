@@ -6,7 +6,7 @@ MQE requires Java version 1.7 or later. Installation instructions and downloads 
 ## Download
 [Download MQE version 2.0.3 (zip | 37.1 MB)](https://github.com/immregistries/mqe/blob/master/dqa-message-hub-2.0.3.war)
 
-## Unzip to Local Folder
+## Unzip
 Unzip the contents into a local folder. Recommended folder name: MQE
 
 ## Start
