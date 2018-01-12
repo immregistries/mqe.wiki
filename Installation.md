@@ -10,7 +10,7 @@ MQE requires Java version 1.7 or later. Installation instructions and downloads 
 Unzip the contents into a local folder. Recommended folder name: MQE
 
 ## Start
-In the local folder you will find the start script. On PC systems double click the start.bat file or on other systems click or run start.sh. 
+In the MQE folder you will find the start script. On PC systems double click the start.bat file or on other systems click or run start.sh. 
 
 ## Open in Web Browser
 MQE Tool should now be running on your local system. You can access it via your browser here: [http://localhost:8756/mqe](http://localhost:8756/mqe)
