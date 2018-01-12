@@ -8,6 +8,8 @@ Download the MQE Tool here.
 
 ## Unzip MQE Tool to local folder
 
-## Run bat/sh Script
+## Start MQE Tool
+The tool runs as a local web server on your computer. On PC systems double click the start.bat file or on other systems click or run start.sh. 
 
 ## Open in Web Browser
+
