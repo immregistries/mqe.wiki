@@ -1,5 +1,7 @@
 You must have admin rights to your system in order to complete installation. 
 
+> _**BETA Software Warning**: This software is to be used for evaluation and feedback purposes only. The MQE is under active development and is not yet capable of providing accurate analysis. Use this software at your own risk and expect to see missing sections, incomplete implementation and bugs.   _
+
 ## Install Java
 MQE requires Java version 1.7 or later. Installation instructions and downloads can be found here: [https://www.java.com/en/download/help/download_options.xml](https://www.java.com/en/download/help/download_options.xml)
 
