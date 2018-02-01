@@ -4,7 +4,7 @@ The Message Quality Evaluation (MQE) Tool is an open-source application that wil
 
 # How is it used?
 
-Individual users will be able to take advantage of a stand-alone implementation of the MQE. More advanced implementers will be able to integrate the tool with their IIS to automate evaluation, report generation, and even make decisions about whether or not data are appropriate for IIS consumption.
+Individual users will be able to take advantage of a stand-alone implementation of the MQE. [Click here](https://github.com/immregistries/mqe/wiki/Installation) for stand-alone installation instructions. More advanced implementers will be able to integrate the tool with their IIS to automate evaluation, report generation, and even make decisions about whether or not data are appropriate for IIS consumption.
 
 # Why use it?
 
