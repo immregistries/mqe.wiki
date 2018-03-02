@@ -18,8 +18,21 @@ Follow the instructions and install a JDK 1.7 or newer: [Oracle JDK 1.8](http://
 
 ## Step 3: Install latest version of Eclipse
 Follow the instructions here: http://www.eclipse.org/downloads/
-*Click "download packages"
-*Select "Eclipse IDE for Java EE Developers, 64 bit"
-*Point workspace to local directory (e.g. "C:\dev\DQA")
+* Click "download packages"
+* Select "Eclipse IDE for Java EE Developers, 64 bit"
+* Point workspace to local directory (e.g. "C:\dev\DQA")
 
 ## Step 4: Install Spring IDE
+Find installation within "Eclipse Marketplace" in Eclipse "Help" menu
+
+## Step 5: Join Github repository
+* Create account (or use existing account)
+* Contact MQE project team and given them your account and ask to be added to project
+* Wait to be invited to join these repositories
+** codebase-client
+** dqa-validator
+** dqa-hl7-util
+** dqa-message-hub
+** mqe
+
+
