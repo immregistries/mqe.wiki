@@ -71,5 +71,7 @@ This step adds the projects file to tell Eclipse where the dependencies are. Thi
 For each project you will need to run the following command in the project folder where the pom.xml file is stored:
 `mvn eclipse:eclipse`
 
-# Step 9: Create new project in Eclipse and give it the same name as the folder in your dev directory. This will trigger Eclipse to open the project and read the setup that maven created. 
+# Step 9: Open project in Elipse
+
+Create new project in Eclipse and give it the same name as the folder in your dev directory. This will trigger Eclipse to open the project and read the setup that maven created. 
 
