@@ -32,6 +32,8 @@ Process:
 * Contact MQE project team and given them your account and ask to be added to project
 * Wait to be invited to join the repositories
 
+While you wait to join the repository you can continue the rest of the steps. You can check out any project as long as you have a Github account. You only need to be added to the project when you are ready to commit changes. 
+
 Here are the MQE related repositories:
 * [dqa-hl7-util](https://github.com/immregistries/dqa-hl7-util)
 * [dqa-message-hub](https://github.com/immregistries/dqa-message-hub)
@@ -44,14 +46,30 @@ Here are the MQE related repositories:
 * [dqa-webui](https://github.com/immregistries/dqa-webui)
 * [dqa-database](https://github.com/immregistries/dqa-database)
 
-# Step 5: Install Maven
+# Step 6: Install Sourcetree
+
+Sourcetree will give you client access to Github. [Installation](https://www.sourcetreeapp.com/)
+
+Notes that are useful during installation:
+* Log in with Atlassian/Jira credentials
+* At the "Atlassian Account" step of installation, choose "Git hub"
+* Under "Authentication" choose "Basic"
+* Enter Gibhub account credentials
+
+Once installed you can download one of the repositories above by clicking on "Clone" within sourcetree and specifying the URL of one of the repositories above. You will need to specify a separate local folder for each repository you clone. Some of the projects depend on others, so you will probably find it best to clone them all. 
+
+# Step 7: Install Maven
 
 Installation site is here: [Maven.org](http://maven.apache.org/install.html)
 
 For Windows users, you can also see instructions here: [mkyong.com](http://www.mkyong.com/maven/how-to-install-maven-in-windows/)
 
-# Step 6: Prep project for Eclipse
+# Step 8: Prep project for Eclipse
 
 This step adds the projects file to tell Eclipse where the dependencies are. This step will need to be run for every project you are working on or trying to build. IDE's often integrate Maven in and this same command can be done from with Eclipse or other IDE's. This instruction shows you how to do it from the Maven command line. 
 
-* type `mvn eclipse:eclipse`
+For each project you will need to run the following command in the project folder where the pom.xml file is stored:
+`mvn eclipse:eclipse`
+
+# Step 9: Create new project in Eclipse and give it the same name as the folder in your dev directory. This will trigger Eclipse to open the project and read the setup that maven created. 
+
