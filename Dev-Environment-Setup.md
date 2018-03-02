@@ -26,13 +26,18 @@ Follow the instructions here: http://www.eclipse.org/downloads/
 Find installation within "Eclipse Marketplace" in Eclipse "Help" menu
 
 ## Step 5: Join Github repository
+Process:
 * Create account (or use existing account)
 * Contact MQE project team and given them your account and ask to be added to project
-* Wait to be invited to join these repositories
-** codebase-client
-** dqa-validator
-** dqa-hl7-util
-** dqa-message-hub
-** mqe
-
-
+* Wait to be invited to join the repositories
+Here are the MQE related repositories:
+* [dqa-hl7-util](https://github.com/immregistries/dqa-hl7-util)
+* [dqa-message-hub](https://github.com/immregistries/dqa-message-hub)
+* [dqa-nist-validator-connector](https://github.com/immregistries/dqa-nist-validator-connector)
+* [dqa-validator](https://github.com/immregistries/dqa-validator)
+* [dqa-codebase-client](https://github.com/immregistries/dqa-codebase-client)
+* [dqa-codebase-util](https://github.com/immregistries/dqa-codebase-util)
+* [dqa-codebase](https://github.com/immregistries/dqa-codebase)
+* [dqa-command-line](https://github.com/immregistries/dqa-command-line)
+* [dqa-webui](https://github.com/immregistries/dqa-webui)
+* [dqa-database](https://github.com/immregistries/dqa-database)
