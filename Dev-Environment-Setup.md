@@ -8,3 +8,18 @@ Instructions for installing and using the following software:
 Not all the software listed above must be installed, and alternatives exists. You are free to use a different but equivalent tool than one listed above but if you are unsure it is recommended to choose the recommended tool. If you have problems it will be easier for you to find help from someone else in the project. 
 
 # MQE Development Environment Setup
+
+## Step 1: Create a local development folders
+For example:
+`C:\dev\mqe`
+
+## Step 2: Install Java JDK
+Follow the instructions and install a JDK 1.7 or newer: [Oracle JDK 1.8](http://www.oracle.com/technetwork/java/javase/downloads/jdk8-downloads-2133151.html)
+
+## Step 3: Install latest version of Eclipse
+Follow the instructions here: http://www.eclipse.org/downloads/
+*Click "download packages"
+*Select "Eclipse IDE for Java EE Developers, 64 bit"
+*Point workspace to local directory (e.g. "C:\dev\DQA")
+
+## Step 4: Install Spring IDE
