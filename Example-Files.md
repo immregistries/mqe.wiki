@@ -2,7 +2,7 @@ For testing purposes a set of files have been created that may be loaded into th
 
 # Focused Testing
 The following files may be used to test specific aspects of the MQE:
-* [NIST 2014 - 7 Messages](mqe/examples/NIST 2014 Test Cases - 7 messages.hl7.txt): Messages modeled after the NIST 2014 test cases (IG r1.4 format)
+* [NIST 2014 - 7 Messages](https://github.com/immregistries/mqe/examples/NIST 2014 Test Cases - 7 messages.hl7.txt): Messages modeled after the NIST 2014 test cases (IG r1.4 format)
 
 
 # General Testing
