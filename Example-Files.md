@@ -9,3 +9,10 @@ The following files may be used to test specific aspects of the MQE:
 * [Quality Issues](https://github.com/immregistries/mqe/raw/master/examples/Quality_Issues_254_messages.hl7.txt): Messages with various data quality issues
 
 # General Testing
+These are large files that might be used for general testing.
+* [Large File A](https://github.com/immregistries/mqe/raw/master/examples/Large_File_A_1819_messages.hl7.txt): Large file of messages with various issues
+* [Large File B](https://github.com/immregistries/mqe/raw/master/examples/Large_File_B_1794_messages.hl7.txt): Large file of messages with various issues
+* [Large File C](https://github.com/immregistries/mqe/raw/master/examples/Large_File_C_1863_messages.hl7.txt): Large file of messages with various issues
+* [Large File D](https://github.com/immregistries/mqe/raw/master/examples/Large_File_D_1863_messages.hl7.txt): Large file of messages with various issues
+* [Large File E](https://github.com/immregistries/mqe/raw/master/examples/Large_File_E_1859_messages.hl7.txt): Large file of messages with various issues
+* [Zip File](https://github.com/immregistries/mqe/raw/master/examples/All_Large_Files_9198_messages.hl7.zip): All large files zipped together
