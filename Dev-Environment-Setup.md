@@ -43,3 +43,15 @@ Here are the MQE related repositories:
 * [dqa-command-line](https://github.com/immregistries/dqa-command-line)
 * [dqa-webui](https://github.com/immregistries/dqa-webui)
 * [dqa-database](https://github.com/immregistries/dqa-database)
+
+# Step 5: Install Maven
+
+Installation site is here: [Maven.org](http://maven.apache.org/install.html)
+
+For Windows users, you can also see instructions here: [mkyong.com](http://www.mkyong.com/maven/how-to-install-maven-in-windows/)
+
+# Step 6: Prep project for Eclipse
+
+This step adds the projects file to tell Eclipse where the dependencies are. This step will need to be run for every project you are working on or trying to build. IDE's often integrate Maven in and this same command can be done from with Eclipse or other IDE's. This instruction shows you how to do it from the Maven command line. 
+
+* type `mvn eclipse:eclipse`
