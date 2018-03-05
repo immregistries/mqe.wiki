@@ -1,6 +1,6 @@
 Instructions for installing and using the following software:
 * Java Development Kit (JDK) - [JDK install](http://www.oracle.com/technetwork/java/javase/downloads/index.html)
-* Development Environment (IDE) -[Spring Tool Suite Install (Built on Eclipse)](https://spring.io/tools/sts)
+* Development Environment (IDE) -[Spring Tool Suite Install (Built on Eclipse)](https://spring.io/tools/sts) - make sure to rename the folder after it unzips.  The default name will be too long. 
 * Github - set up an account and make sure you have access to MQE 
 * Sourcetree  [Source Tree Git Client Install](https://www.atlassian.com/software/sourcetree)
 * Maven [Maven Install](https://maven.apache.org/)
