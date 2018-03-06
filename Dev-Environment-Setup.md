@@ -40,6 +40,8 @@ Here are the MQE related repositories:
 * [dqa-nist-validator-connector](https://github.com/immregistries/dqa-nist-validator-connector)
 * [dqa-validator](https://github.com/immregistries/dqa-validator)
 * [dqa-codebase-client](https://github.com/immregistries/dqa-codebase-client)
+
+These are other repositories that are not required for MQE to function. 
 * [dqa-codebase-util](https://github.com/immregistries/dqa-codebase-util)
 * [dqa-codebase](https://github.com/immregistries/dqa-codebase)
 * [dqa-command-line](https://github.com/immregistries/dqa-command-line)
