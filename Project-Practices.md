@@ -17,10 +17,7 @@ The work involves five core modules.  The modules are:
 * [dqa-nist-validator-connector](https://github.com/immregistries/dqa-nist-validator-connector)
 * [dqa-validator](https://github.com/immregistries/dqa-validator)
 * [dqa-codebase-client](https://github.com/immregistries/dqa-codebase-client)
-
-# Optional: Sprint Retrospective
-At the end of a sprint, there will be a meeting to reflect on the process, give shout outs for the things that went well, and identify any ways we could improve it.  
-
+ 
 # Git practices
 1. Each sprint will have its own branch.  To begin with, these will be named for a release version. This will be marked as default branch for the repository. The sprint versions will be named with this pattern: yyyy.mm.v (year, month, version).  For example: 2018.03.1
 2. All work done during a sprint will be done as branch from the sprint branch.
