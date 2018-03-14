@@ -16,7 +16,7 @@ The work involves five core modules.  The modules are:
 * [dqa-codebase-client](https://github.com/immregistries/dqa-codebase-client)
  
 # Git practices
-1. Each sprint will have its own branch.  To begin with, these will be named for a release version. This will be marked as default branch for the repository. The sprint versions will be named with this pattern: yyyy.mm.v (year, month, version).  For example: 2018.03.1
+1. Each sprint will have its own branch, named for the corresponding release version. This will be marked as default branch for the repository. The sprint versions will be named with this pattern: yyyy.mm.v (year, month, version).  For example: 2018.03.1
 2. All work done during a sprint will be done as branch from the sprint branch.
 3. For each issue, the dev working on it will create a branch in this format: name/mqe-##  where "name" is the name of the developer. 
 4. When the dev work is complete, and the code has been reviewed, a pull request will be created by that developer to indicate they're ready for the code to be merged into the sprint branch. 
