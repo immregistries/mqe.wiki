@@ -1,5 +1,5 @@
 # Sprint Setup
-At the beginning of each sprint, a new section will be added to the release notes page. It will contain: 
+At the beginning of each sprint, a new section will be added to the top of the release notes page. It will contain: 
 1. Version Number (which is also the sprint branch name)
 2. Release Notes (add release notes as issues are completed)
 
