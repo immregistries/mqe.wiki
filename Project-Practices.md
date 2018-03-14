@@ -1,7 +1,7 @@
 # Sprint Setup
 At the beginning of each sprint, a new wiki page will be entered for the release version.  It will have: 
 1. Version Number (which is also the sprint branch name)
-2. Release Notes (We will add release notes for each issue as they are finished during the sprint)
+2. Release Notes (add release notes as issues are completed)
 2. Participating Devs 
 
 
