@@ -3,6 +3,8 @@ At the beginning of each sprint, a new section will be added to the release note
 1. Version Number (which is also the sprint branch name)
 2. Release Notes (add release notes as issues are completed)
 
+(TODO: There's more that could be described here)
+
 # Sprint output
 The goal of a sprint will be to publish meaningful improvements to the [core MQE project](https://github.com/immregistries/mqe). At the end of each sprint, a new build of the MQE project will be created, and pushed out to the MQE github repository. Each sprint version will have a branch named after the sprint in the format yyyy.mm.v. It will be merged into the master branch so the the master is the most recent version.  Previous versions can be accessed through the branches. 
 
