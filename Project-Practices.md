@@ -1,11 +1,8 @@
 # Sprint Setup
-At the beginning of each sprint, a new wiki page will be entered with details about the sprint. This will include: 
-1. Sprint branch name
+At the beginning of each sprint, a new wiki page will be entered for the release version.  It will have: 
+1. Version Number (which is also the sprint branch name)
+2. Release Notes (We will add release notes for each issue as they are finished during the sprint)
 2. Participating Devs 
-3. Dates of the sprint
-4. Scrum time
-5. Scrum conf info. 
-6. MQE issues chosen for the sprint. 
 
 
 # Sprint output
