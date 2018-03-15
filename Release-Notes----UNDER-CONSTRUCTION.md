@@ -1,0 +1,13 @@
+# 2.50 Beta
+Summary: This release contains functionality required for demonstration at the inaugural MQE Project Team meeting. Basic functionality includes MQE branding, navigation, basic reports, and placeholder templates for vaccine reporting and error reporting. Issues addressed for this release are described below.
+### Change display references from DQA to MQE (Issue #3)
+Original code base and project was called DQA. Rebranding to MQE was necessary to mitigate confusion about the tool. UI references to DQA were changed to MQE. Internal references were not modified.
+### Incorporate navigation (Issue #1)
+Users should be able to use a menu to navigate to appropriate display screens instead of having to rely on known URLs. A navigation menu was included that allows users to get from the Dashboard view to the File Import and Demo views. 
+### Ability to download ACK (Issue #4)
+ACKs were being generated after processing, but users were unable to access those. Users are now able to click a button to download ACKS for recently processed files. These are not stored beyond the current running session.
+### Address file import display (Issue #1)
+This fix allows users to see that status of the file they are currently importing. This feature exist during the current session only.
+
+# Pre-release Functionality
+[Nathan/Josh]: Need to describe the state of the tool/code prior to the first package being available for download. This is an AIRA request -- a sort of "state of the tool" prior to JDI involvement.
