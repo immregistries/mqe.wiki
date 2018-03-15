@@ -20,4 +20,24 @@ The work involves five core modules.  The modules are:
 2. All work done during a sprint will be done as branch from the sprint branch.
 3. For each issue, the dev working on it will create a branch in this format: name/mqe-##  where "name" is the name of the developer. 
 4. When the dev work is complete, and the code has been reviewed, a pull request will be created by that developer to indicate they're ready for the code to be merged into the sprint branch. 
-5. At the end of a sprint, the sprint branch will be merged into master, and will represent a release of the code. 
+5. At the end of a sprint, the sprint branch will be merged into master, and will represent a release of the code.
+
+# Roles
+1. MQE Project Team: determine priorities for development
+2. Scrum Master: Schedule sprint cycle and daily scrums. Assign issue(s) to developers during sprint. Ensure that issues are assigned to the appropriate Milestone (named Sprint - MMM DD-DD, YYYY) and Project (e.g., Initial Public Release v2.5)
+3. Lead Developer: Confirm that the master branch is protected and that a new default development branch has been created. Create new Development Branch post Sprint and merge all new code to the Master Brach post Sprint. 
+4. Developer: Create a new branch from the current default branch named for each issue the branch will address(see above naming convention)
+5. Code Reviewer: After the primary developer denotes that their code is ready for merging a secondary review of the code must be performed by a developer that works for a different entity than the primary developer. 
+
+# Scheduling and Engagement
+A 2-week sprint cycle will typically begin on a Monday and conclude Friday of the following week. A pre-sprint meeting may be scheduled the Friday prior to the cycle onset and work may begin any time following that meeting.
+The Wednesday prior to the conclusion of the sprint is the deadline for code development. Secondary code review must happen prior to the final scrum on Friday. 
+
+Developers are expected to attend daily scrums to provide status updates to the Team, solicit help when needed, and discuss any potential blockers to getting the issue resolved within the Sprint window. 
+
+# Testing and Code Review
+Developers are expected to test their code to ensure it is bug free. When a developer is confident that they have resolved an issue, they push their branch to the project for code review. 
+
+If the secondary reviewer finds the code acceptable without modification, the reviewer comments as such and submits a pull request. If adjustments to the code are made or the secondary reviewer does not feel the code is sufficient to address the issue, the reviewer should comment and notify the developer. This cycle should repeat until the code is deemed sufficient.
+
+Prior to the final scrum/post-Sprint meeting, developers must have all approved code submitted to the Development branch. During the final scrum/post-Spring meeting the composite branch will be merged with the master branch. 
