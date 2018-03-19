@@ -1,12 +1,7 @@
-# THIS SECTION IS CURRENTLY UNDER CONSTRUCTION
-
-***
-
-# 2.51 Beta
+# 2.51 Beta - available 2018.03.19
 Summary:
 ### Reporting affirmatives (Issue #40)
 ### Codes Received Report Section (Issue #8)
-### Report Completeness Section (Issue #9)
 ### Identifying element issue was found on (Issue #41)
 The MQE will not identify exactly where an issue was found. Before this the MQE would indicate where it would be found generally, for example it might say that NDC was in RXA-5. But now the MQE will be able to indicate that it found the NDC in RXA[3]-5.4. In this way it will be possible to determine exactly where the value was found (or not found if empty.)
 
