@@ -5,7 +5,7 @@ Summary:
 ### Identifying element issue was found on (Issue #41)
 The MQE will not identify exactly where an issue was found. Before this the MQE would indicate where it would be found generally, for example it might say that NDC was in RXA-5. But now the MQE will be able to indicate that it found the NDC in RXA[3]-5.4. In this way it will be possible to determine exactly where the value was found (or not found if empty.)
 
-### Exposing all elements (Issue # XX)
+***
 
 # 2.50 Beta
 Summary: This release contains functionality required for demonstration at the inaugural MQE Project Team meeting. Basic functionality includes MQE branding, navigation, basic reports, and placeholder templates for vaccine reporting and error reporting. Issues addressed for this release are described below.
@@ -17,6 +17,8 @@ Users should be able to use a menu to navigate to appropriate display screens in
 ACKs were being generated after processing, but users were unable to access those. Users are now able to click a button to download ACKS for recently processed files. These are not stored beyond the current running session.
 ### Address file import display (Issue #1)
 This fix allows users to see that status of the file they are currently importing. This feature exist during the current session only.
+
+***
 
 # Pre-release Functionality
 [Nathan/Josh]: Need to describe the state of the tool/code prior to the first package being available for download. This is an AIRA request -- a sort of "state of the tool" prior to JDI involvement.
