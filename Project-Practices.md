@@ -40,4 +40,9 @@ Developers are expected to test their code to ensure it is bug free. When a deve
 
 If the secondary reviewer finds the code acceptable without modification, the reviewer comments as such and submits a pull request. If adjustments to the code are made or the secondary reviewer does not feel the code is sufficient to address the issue, the reviewer should comment and notify the developer. This cycle should repeat until the code is deemed sufficient.
 
+The code reviewer should use the following check list:
+1. Does the code address the issue
+2. Is the code formatted according to the common formatting conventions?
+3. Will the code compile without errors or warnings?
+
 Prior to the final scrum/post-Sprint meeting, developers must have all approved code submitted to the Development branch. During the final scrum/post-Spring meeting the composite branch will be merged with the master branch. 
