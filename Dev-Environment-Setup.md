@@ -21,8 +21,13 @@ Follow the instructions here: http://www.eclipse.org/downloads/
 * Click "download packages"
 * Select "Eclipse IDE for Java EE Developers, 64 bit"
 * Point workspace to local directory (e.g. "C:\dev\DQA")
+* (Alternatively, download "[Spring Tool Suite](https://spring.io/tools/sts)" instead of Eclipse, and skip Step 5 below)
 
-## Step 4: Install Spring IDE
+## Step 4: Import MQE Codestyles
+* file > preferences > java > codestyle > formatter > 
+* Import MQE Codestyle XML: [mqe codestyle](https://github.com/immregistries/mqe/blob/master/mqe_codestyle_eclipse.xml)
+
+## Step 5: Install Spring IDE
 Find installation within "Eclipse Marketplace" in Eclipse "Help" menu
 
 ## Step 5: Join Github repository
