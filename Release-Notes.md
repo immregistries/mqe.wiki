@@ -4,7 +4,7 @@ Summary:
 ### Codes Received Report Section (Issue #8)
 The codes received section of the report now displays all codes (CVX, MVX, etc.) for a given day.  The report is grouped by field names from which the codes are derived and also display a total count for readability.
 ### Identifying element issue was found on (Issue #41)
-The MQE will not identify exactly where an issue was found. Before this the MQE would indicate where it would be found generally, for example it might say that NDC was in RXA-5. But now the MQE will be able to indicate that it found the NDC in RXA[3]-5.4. In this way it will be possible to determine exactly where the value was found (or not found if empty.)
+The MQE will now identify exactly where an issue was found. Before this the MQE would indicate where it would be found generally, for example it might say that NDC was in RXA-5. But now the MQE will be able to indicate that it found the NDC in RXA[3]-5.4. In this way it will be possible to determine exactly where the value was found (or not found if empty.)
 
 ***
 
