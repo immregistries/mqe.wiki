@@ -21,7 +21,7 @@ Follow the instructions here: http://www.eclipse.org/downloads/
 * Click "download packages"
 * Select "Eclipse IDE for Java EE Developers, 64 bit"
 * Point workspace to local directory (e.g. "C:\dev\DQA")
-* (Alternatively, download "Spring Tool Suite [https://spring.io/tools/sts](https://spring.io/tools/sts)", a special build of Eclipse pre-packaged with spring tools, and skip Step 5 below)
+* (Alternatively, download Spring Tool Suite [https://spring.io/tools/sts](https://spring.io/tools/sts), a special build of Eclipse pre-packaged with spring tools, and skip Step 5 below)
 
 ## Step 4: Import MQE Codestyles
 * file > preferences > java > codestyle > formatter > 
