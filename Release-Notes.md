@@ -1,6 +1,6 @@
-# 2.51 Beta - available 2018.03.19
-Summary:
+# 2.51 Beta - 2018.03.19
 ### Reporting affirmatives (Issue #40)
+Report what issues were evaluated evaluated on a particular record. Code will facilitate NIST/Data At Rest project for calculating percentages of issues related to the whole sample of patient records.
 ### Codes Received Report Section (Issue #8)
 The codes received section of the report now displays all codes (CVX, MVX, etc.) for a given day.  The report is grouped by field names from which the codes are derived and also display a total count for readability.
 ### Identifying element issue was found on (Issue #41)
