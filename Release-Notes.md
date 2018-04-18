@@ -1,4 +1,4 @@
-# 2.51 Beta - 2018.03.19
+# 2.50 Beta - 2018.03.19
 ### Reporting affirmatives (Issue #40)
 Report what issues were evaluated evaluated on a particular record. Code will facilitate NIST/Data At Rest project for calculating percentages of issues related to the whole sample of patient records.
 ### Codes Received Report Section (Issue #8)
