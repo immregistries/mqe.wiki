@@ -1,3 +1,22 @@
+# 2018.4 Beta - 2018.04.20
+### Codebase XML file should be easy to update (Issue #39)
+The codebase XML file has been moved to exist outside the program WAR file so that it can be updated without having to upgrade the core software. 
+
+### Improve HL7 error location support (Issue #13)
+Fixed issue with not reporting the exact location of an issue. 
+
+### Add SmartyStreets/Address cleansing to validation (Issue #32)
+SmartyStreets support has now been integrated. Users must enable this support. See instructions on wiki. 
+
+### Time of message not displaying in report (Issue #57)
+Time the message was sent was not captured or displayed. This has been fixed. 
+
+### Provider/PIN not pulled from message (Issue #56)
+Provider/PIN is now pulled from MSH-4 in the message. 
+
+### Add Completeness for vaccine type to report (Issue #9)
+Initial work has been done to give information about the completeness of administered vaccines received. More work is expected in this area. The community needs to review what is there and give feedback. 
+
 # 2.50 Beta - 2018.03.19
 ### Reporting affirmatives (Issue #40)
 Report what issues were evaluated evaluated on a particular record. Code will facilitate NIST/Data At Rest project for calculating percentages of issues related to the whole sample of patient records.
