@@ -7,7 +7,7 @@ This software must only be used for evaluation and feedback purposes.
 MQE requires Java version 1.7 or later. Installation instructions and downloads can be found here: [https://www.java.com/en/download/help/download_options.xml](https://www.java.com/en/download/help/download_options.xml)
 
 ## Download
-[Download the current MQE tool (zip | 33 MB)](https://github.com/immregistries/mqe/raw/master/dqa-message-hub-2.5.0-BETA.zip)
+[Download the current MQE tool (zip | 33 MB)](https://github.com/immregistries/mqe/blob/2018.4/dqa-message-hub.zip?raw=true)
 
 ## Unzip
 Unzip the contents into a local folder. Recommended folder name: MQE
