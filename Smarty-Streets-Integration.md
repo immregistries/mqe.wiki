@@ -14,15 +14,11 @@ To setup SmartyStreets service in the MQE tool you will need:
 *Latest version of the MQE tool installed on your local system
 *Have the SmartyStreets access tokens assigned to your IIS
 
-Once you have the tokens, find the `validation.properties` file that is located in the local MQE installation folder and open in your favorite text editor and enter in the access tokens and ensure that you set enable service to true. 
+Once you have the tokens, find the `validation.properties` file that is located in the local MQE installation folder and open in your favorite text editor and enter in the access tokens and ensure that you set enable service to true. Here are the fields you will need to edit:
+>   smartystreets.authId=x
+>
+>   smartystreets.authToken=x
+>
+>   addresscleanser.enabled=false
 
-Here is an example `validation.properties` file:
-` #If you don't have access to your IIS's authid and token you can still try out this feature by
-  # signing up for a free account at smarty streets, and getting your own authid/token.
-  # using a free smartystreets account, you can do up to 200 lookups per month!
-  # https://smartystreets.com/
-  smartystreets.authId=x
-  smartystreets.authToken=x
-  addresscleanser.enabled=false`
-
-Once saved, stop and then restart the MQE tool for service to be enabled.
+Make sure you enable the service! Once saved, stop and then restart the MQE tool for service to be enabled.
