@@ -21,4 +21,4 @@ Once you have the tokens, find the `validation.properties` file that is located 
 >
 >   addresscleanser.enabled=false
 
-Make sure you enable the service! Once saved, stop and then restart the MQE tool for service to be enabled.
+Once saved, stop and then restart the MQE tool for service to be enabled.
