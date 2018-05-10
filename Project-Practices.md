@@ -46,3 +46,6 @@ The code reviewer should use the following check list:
 3. Will the code compile without errors or warnings?
 
 Prior to the final scrum/post-Sprint meeting, developers must have all approved code submitted to the Development branch. During the final scrum/post-Spring meeting the composite branch will be merged with the master branch. 
+
+# Database Access
+If you want to quickly access your local database during development you can connect using the built-in H2 browser. [http://localhost:8756/h2](http://localhost:8756/h2) 
