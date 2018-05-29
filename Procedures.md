@@ -51,3 +51,7 @@ We utilize the `Release` concept in github to create a copy of the code at a spe
 ## 4. Verify the release
 
 Finish by downloading the MQE release .zip file and running the project to verify that it works as intended!
+
+## 5. Prepare for the next Sprint
+
+Create branches for the next sprint, and update the pom.xml to the new version for the sprint.  Commit directly to the sprint branch. 
