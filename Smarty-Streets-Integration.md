@@ -1,6 +1,8 @@
+# Smarty Streets Integration
+
 Access to [SmartyStreets](https://smartystreets.com/) is available to all AIRA member IIS programs and connection to SmartyStreets is now supported by MQE.
  
-# SmartyStreets Service offered by AIRA
+## SmartyStreets Service offered by AIRA
 
 This service is a data quality intervention. It comes at no cost, though it may require internal resources for integration. IIS can choose from several ways of connecting to the service, including manual batch processing, automated batch processing, an HL7 real-time solution, and/or a user interface API. If you do not participate in the program, here’s how to enroll:
  
